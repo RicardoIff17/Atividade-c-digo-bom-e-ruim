@@ -1,7 +1,5 @@
 # Exercício – Código de Má Qualidade vs Código de Qualidade
 
-**Nome do aluno:** [Seu nome aqui]  
-**Linguagem:** JavaScript
 
 ## 📖 Sobre Qualidade de Código
 
